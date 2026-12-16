@@ -1,0 +1,8 @@
+data/*.csv
+data/tweets.tsv
+tmp/
+__pycache__/
+*.pyc
+results_backup/
+*.zip
+.venv/
